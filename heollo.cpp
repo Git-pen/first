@@ -1,5 +1,6 @@
 #include <iostream>
-using namespace std;
-int main(){
-  cout<<"heoolo";
+
+int main() {
+    std::cout << "heoolo" << std::endl;
+    return 0;
 }
